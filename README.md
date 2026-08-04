@@ -80,7 +80,7 @@ drive.mount('/content/drive')
 - Или выполните в новой ячейке:
 from google.colab import files
 files.download('table_dynamics.csv')
-# Повторите для остальных файлов: table_asjc_dynamics.csv, table_journal_metrics_full.csv, table_selfcit.csv, journals_growth_correct.csv
+Повторите для остальных файлов: table_asjc_dynamics.csv, table_journal_metrics_full.csv, table_selfcit.csv, journals_growth_correct.csv
 
 ---
 
@@ -89,10 +89,10 @@ files.download('table_dynamics.csv')
 Скрипт автоматически загружает данные по публичным ссылкам. Вам не нужно ничего скачивать вручную.
 
 Основной датасет: CWTS Journal Indicators (март 2026)
-Ссылка для скачивания: https://docs.google.com/spreadsheets/d/e/2PACX-1vSETe-0hT6Y3TEGP5GkDIqhwqQbcyF0IYpRO1D3yainm2Hvc3rX-CiDQLoMPgQSVxmbAnmVheCNH5_q/pub?output=csv
+Ссылка для скачивания: https://www.journalindicators.com/Content/CWTS%20Journal%20Indicators%20March%202026.xlsx
 
 Экспертный список: Перечень российских журналов в Scopus
-Ссылка для скачивания: https://docs.google.com/spreadsheets/d/e/2PACX-1vRHuSNBoyXrjtzZInQ5UXrFimVJ80m9AOvquKlg8BtfUy1AXa9X5UYYLKsP_RRw0iLgVCaymOH8LKmm/pub?output=csv
+Ссылка для скачивания: https://rassep.ru/upload/iblock/a02/umn6v96ibjrhnm7rl4sua7glyef1uje7/PERECHEN_ROSSIYSKIKH_ZHURNALOV_INDEKSIRUEMYKH_V_BD_SCOPUS_15022026_na_sayt_fin.xlsx
 
 ---
 
@@ -155,9 +155,9 @@ files.download('table_dynamics.csv')
 
 Если вы используете этот код или данные в своем исследовании, пожалуйста, цитируйте:
 
-Автор: Ваше имя (замените на реальное)
+Автор: Maksim Khrustalev
 Название: Profiling of Russian Medical Journals in Scopus (2016–2025)
-Год: 2025
+Год: 2026
 Версия: v4.0
 DOI: 10.5281/zenodo.XXXXXXX (замените на реальный DOI)
 Ссылка: https://github.com/your-username/your-repo-name (замените на реальную ссылку)
@@ -169,9 +169,9 @@ DOI: 10.5281/zenodo.XXXXXXX (замените на реальный DOI)
 ## 🤝 Контакты
 
 По вопросам, связанным с исследованием или воспроизводимостью, обращайтесь:
-Имя: [Ваше имя]
-Email: [ваш email]
-ORCID: [ваш ORCID]
+Имя: Maksim Khrustalev
+Email: mim70.70@gmail.com
+ORCID: 0000-0002-1175-2350
 
 ## 🙏 Благодарности
 
