@@ -29,24 +29,36 @@
 ## 📂 Структура репозитория
 
 Папка data/
-  └── final_dataset.csv          (очищенный датасет, 1603 записи)
+
+              └── final_dataset.csv          (очищенный датасет, 1603 записи)
 
 Папка scripts/
-  └── analysis_v4.0.ipynb        (Jupyter Notebook с полным кодом)
+
+              └── analysis_v4.0.ipynb        (Jupyter Notebook с полным кодом)
 
 Папка results/
-  ├── table_dynamics.csv         (динамика показателей 2016–2025)
-  ├── table_asjc_dynamics.csv    (динамика узких тематик ASJC)
-  ├── table_journal_metrics_full.csv (метрики всех 221 журналов)
-  ├── table_selfcit.csv          (анализ самоцитирования)
-  ├── journals_growth_correct.csv (ежегодный прирост журналов)
-  ├── active_journals_by_year.png (график активных журналов)
-  └── new_journals_by_year.png   (график новых журналов)
+
+              ├── table_dynamics.csv         (динамика показателей 2016–2025)
+  
+              ├── table_asjc_dynamics.csv    (динамика узких тематик ASJC)
+  
+              ├── table_journal_metrics_full.csv (метрики всех 221 журналов)
+  
+              ├── table_selfcit.csv          (анализ самоцитирования)
+  
+              ├── journals_growth_correct.csv (ежегодный прирост журналов)
+  
+              ├── active_journals_by_year.png (график активных журналов)
+  
+              └── new_journals_by_year.png   (график новых журналов)
 
 Корневые файлы:
-  ├── README.md                  (этот файл)
-  ├── LICENSE                    (лицензия MIT)
-  └── CITATION.cff               (информация для цитирования)
+
+               ├── README.md                  (этот файл)
+  
+               ├── LICENSE                    (лицензия MIT)
+  
+               └── CITATION.cff               (информация для цитирования)
 
 ---
 
