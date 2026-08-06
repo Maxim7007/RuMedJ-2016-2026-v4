@@ -1,16 +1,16 @@
-# RuMedJ-2016-2026-v4
 # Профилирование российских и белорусских медицинских журналов в Scopus (2016–2025)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.21821083)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## 📌 О проекте
 
-Данный репозиторий содержит **полностью воспроизводимый код** и результаты исследования, посвященного описательному профилированию российских медицинских журналов, индексируемых в Scopus, за период **2016–2025 гг.**
+Данный репозиторий содержит **полностью воспроизводимый код** и результаты исследования, посвященного описательному профилированию **российских и белорусских медицинских журналов**, индексируемых в Scopus, за период **2016–2025 гг.**
 
 **Анализ включает:**
 
-- Динамику публикационной активности (`P`) и нормализованного влияния (`SNIP`);
+- Динамику публикационной активности: среднее и общее количество статей на журнал (`P`);
+- Динамику нормализованного влияния (`SNIP`);
 - Структурные сдвиги по узким тематикам (ASJC);
 - Индивидуальные траектории 221 журнала (включая новые издания);
 - Уровень самоцитирования и его связь со стабильностью журналов;
@@ -29,36 +29,24 @@
 ## 📂 Структура репозитория
 
 Папка data/
-
-              └── final_dataset.csv          (очищенный датасет, 1603 записи)
+  └── final_dataset.csv          (очищенный датасет, 1603 записи)
 
 Папка scripts/
-
-              └── analysis_v4.0.ipynb        (Jupyter Notebook с полным кодом)
+  └── analysis_v4.0.ipynb        (Jupyter Notebook с полным кодом)
 
 Папка results/
-
-              ├── table_dynamics.csv         (динамика показателей 2016–2025)
-  
-              ├── table_asjc_dynamics.csv    (динамика узких тематик ASJC)
-  
-              ├── table_journal_metrics_full.csv (метрики всех 221 журналов)
-  
-              ├── table_selfcit.csv          (анализ самоцитирования)
-  
-              ├── journals_growth_correct.csv (ежегодный прирост журналов)
-  
-              ├── active_journals_by_year.png (график активных журналов)
-  
-              └── new_journals_by_year.png   (график новых журналов)
+  ├── table_dynamics.csv         (динамика показателей 2016–2025)
+  ├── table_asjc_dynamics.csv    (динамика узких тематик ASJC)
+  ├── table_journal_metrics_full.csv (метрики всех 221 журналов)
+  ├── table_selfcit.csv          (анализ самоцитирования)
+  ├── journals_growth_correct.csv (ежегодный прирост журналов)
+  ├── active_journals_by_year.png (график активных журналов)
+  └── new_journals_by_year.png   (график новых журналов)
 
 Корневые файлы:
-
-               ├── README.md                  (этот файл)
-  
-               ├── LICENSE                    (лицензия MIT)
-  
-               └── CITATION.cff               (информация для цитирования)
+  ├── README.md                  (этот файл)
+  ├── LICENSE                    (лицензия MIT)
+  └── CITATION.cff               (информация для цитирования)
 
 ---
 
@@ -92,7 +80,7 @@ drive.mount('/content/drive')
 - Или выполните в новой ячейке:
 from google.colab import files
 files.download('table_dynamics.csv')
-Повторите для остальных файлов: table_asjc_dynamics.csv, table_journal_metrics_full.csv, table_selfcit.csv, journals_growth_correct.csv
+# Повторите для остальных файлов: table_asjc_dynamics.csv, table_journal_metrics_full.csv, table_selfcit.csv, journals_growth_correct.csv
 
 ---
 
@@ -101,10 +89,10 @@ files.download('table_dynamics.csv')
 Скрипт автоматически загружает данные по публичным ссылкам. Вам не нужно ничего скачивать вручную.
 
 Основной датасет: CWTS Journal Indicators (март 2026)
-Ссылка для скачивания: https://www.journalindicators.com/Content/CWTS%20Journal%20Indicators%20March%202026.xlsx
+Ссылка для скачивания: https://docs.google.com/spreadsheets/d/e/2PACX-1vSETe-0hT6Y3TEGP5GkDIqhwqQbcyF0IYpRO1D3yainm2Hvc3rX-CiDQLoMPgQSVxmbAnmVheCNH5_q/pub?output=csv
 
-Экспертный список: Перечень российских журналов в Scopus
-Ссылка для скачивания: https://rassep.ru/upload/iblock/a02/umn6v96ibjrhnm7rl4sua7glyef1uje7/PERECHEN_ROSSIYSKIKH_ZHURNALOV_INDEKSIRUEMYKH_V_BD_SCOPUS_15022026_na_sayt_fin.xlsx
+Экспертный список: Перечень российских и белорусских журналов в Scopus
+Ссылка для скачивания: https://docs.google.com/spreadsheets/d/e/2PACX-1vRHuSNBoyXrjtzZInQ5UXrFimVJ80m9AOvquKlg8BtfUy1AXa9X5UYYLKsP_RRw0iLgVCaymOH8LKmm/pub?output=csv
 
 ---
 
@@ -141,7 +129,7 @@ files.download('table_dynamics.csv')
 ## 📈 Ключевые результаты
 
 - Итоговая выборка: 1603 записи, 221 журнал (220 установившихся, 1 новый), 58 тематик
-- Динамика P: рост с 222.6 (2016) до 216.8 (2025)
+- Среднее число статей на журнал: ~217–223 за период. Суммарный объем публикаций вырос с 12 243 (2016) до 48 130 (2025).
 - Динамика SNIP: рост с 0.319 (2016) до 0.303 (2025)
 - Корреляция P и SNIP: r = 0.113 (слабая положительная)
 - Самоцитирование: среднее ~20%, корреляция с CV_SNIP = 0.034
@@ -153,9 +141,9 @@ files.download('table_dynamics.csv')
 
 ## 🗂️ Выходные файлы
 
-- table_dynamics.csv: средние и медианные значения P и SNIP по годам
+- table_dynamics.csv: динамика показателей (среднее и суммарное P, SNIP по годам)
 - table_asjc_dynamics.csv: динамика 58 тематик (абсолютный и относительный прирост)
-- table_journal_metrics_full.csv: метрики всех 221 журнала (CAGR, CV_SNIP, корреляция, статус)
+- table_journal_metrics_full.csv: метрики всех 221 журналов (CAGR, CV_SNIP, корреляция, статус)
 - table_selfcit.csv: среднее и максимальное самоцитирование по журналам
 - journals_growth_correct.csv: ежегодное количество активных и новых журналов
 - active_journals_by_year.png: график количества активных журналов
@@ -167,9 +155,9 @@ files.download('table_dynamics.csv')
 
 Если вы используете этот код или данные в своем исследовании, пожалуйста, цитируйте:
 
-Автор: Maksim Khrustalev
-Название: Profiling of Russian Medical Journals in Scopus (2016–2025)
-Год: 2026
+Автор: Ваше имя (замените на реальное)
+Название: Profiling of Russian and Belarusian Medical Journals in Scopus (2016–2025)
+Год: 2025
 Версия: v4.0
 DOI: 10.5281/zenodo.XXXXXXX (замените на реальный DOI)
 Ссылка: https://github.com/your-username/your-repo-name (замените на реальную ссылку)
@@ -181,10 +169,10 @@ DOI: 10.5281/zenodo.XXXXXXX (замените на реальный DOI)
 ## 🤝 Контакты
 
 По вопросам, связанным с исследованием или воспроизводимостью, обращайтесь:
-Имя: Maksim Khrustalev
-Email: mim70.70@gmail.com
-ORCID: 0000-0002-1175-2350
+Имя: [Ваше имя]
+Email: [ваш email]
+ORCID: [ваш ORCID]
 
 ## 🙏 Благодарности
 
-Автор благодарит Центр наукометрических исследований (CWTS) за предоставление данных и экспертов АНРИ, участвовавших в формировании списка российских журналов.
+Автор благодарит Центр наукометрических исследований (CWTS) за предоставление данных и экспертов АНРИ, участвовавших в формировании списка российских и белорусских журналов.
