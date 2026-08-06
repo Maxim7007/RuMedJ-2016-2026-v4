@@ -98,11 +98,10 @@ files.download('table_dynamics.csv')
 Скрипт автоматически загружает данные по публичным ссылкам. Вам не нужно ничего скачивать вручную.
 
 Основной датасет: CWTS Journal Indicators (март 2026)
-Ссылка для скачивания: https://docs.google.com/spreadsheets/d/e/2PACX-1vSETe-0hT6Y3TEGP5GkDIqhwqQbcyF0IYpRO1D3yainm2Hvc3rX-CiDQLoMPgQSVxmbAnmVheCNH5_q/pub?output=csv
+Ссылка для скачивания: https://www.journalindicators.com/downloads
 
 Экспертный список: Перечень российских и белорусских журналов в Scopus
-Ссылка для скачивания: https://docs.google.com/spreadsheets/d/e/2PACX-1vRHuSNBoyXrjtzZInQ5UXrFimVJ80m9AOvquKlg8BtfUy1AXa9X5UYYLKsP_RRw0iLgVCaymOH8LKmm/pub?output=csv
-
+Ссылка для скачивания: https://rassep.ru/upload/iblock/a02/umn6v96ibjrhnm7rl4sua7glyef1uje7/PERECHEN_ROSSIYSKIKH_ZHURNALOV_INDEKSIRUEMYKH_V_BD_SCOPUS_15022026_na_sayt_fin.xlsx
 ---
 
 ## 🧪 Методология
