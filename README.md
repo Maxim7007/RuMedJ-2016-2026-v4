@@ -1,6 +1,6 @@
 # Профилирование российских и белорусских медицинских журналов в Scopus (2016–2025)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.21821083)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.21823579)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## 📌 О проекте
@@ -170,9 +170,9 @@ files.download('table_dynamics.csv')
 Автор: Ваше имя (замените на реальное)
 Название: Profiling of Russian and Belarusian Medical Journals in Scopus (2016–2025)
 Год: 2025
-Версия: v4.0
-DOI: 10.5281/zenodo.XXXXXXX (замените на реальный DOI)
-Ссылка: https://github.com/your-username/your-repo-name (замените на реальную ссылку)
+Версия: v4.0.1
+DOI: 10.5281/zenodo.21823579
+Ссылка: https://github.com/mim7007/RuMedJ-2016-2026-v4/releases/tag/v4.0.1
 
 ## ⚖️ Лицензия
 
@@ -181,9 +181,9 @@ DOI: 10.5281/zenodo.XXXXXXX (замените на реальный DOI)
 ## 🤝 Контакты
 
 По вопросам, связанным с исследованием или воспроизводимостью, обращайтесь:
-Имя: [Ваше имя]
-Email: [ваш email]
-ORCID: [ваш ORCID]
+Имя: Maksim Khrustalev
+Email: mim70.70@gmail.com
+ORCID: 0000-0002-1175-2350
 
 ## 🙏 Благодарности
 
