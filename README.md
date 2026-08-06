@@ -1,6 +1,6 @@
 # Профилирование российских и белорусских медицинских журналов в Scopus (2016–2025)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.21821083)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## 📌 О проекте
@@ -89,7 +89,9 @@ drive.mount('/content/drive')
 - Или выполните в новой ячейке:
 from google.colab import files
 files.download('table_dynamics.csv')
-# Повторите для остальных файлов: table_asjc_dynamics.csv, table_journal_metrics_full.csv, table_selfcit.csv, journals_growth_correct.csv
+
+Повторите для остальных файлов: table_asjc_dynamics.csv, table_journal_metrics_full.csv, table_selfcit.csv, journals_growth_correct.csv
+
 
 ---
 
@@ -101,7 +103,9 @@ files.download('table_dynamics.csv')
 Ссылка для скачивания: https://www.journalindicators.com/downloads
 
 Экспертный список: Перечень российских и белорусских журналов в Scopus
+
 Ссылка для скачивания: https://rassep.ru/upload/iblock/a02/umn6v96ibjrhnm7rl4sua7glyef1uje7/PERECHEN_ROSSIYSKIKH_ZHURNALOV_INDEKSIRUEMYKH_V_BD_SCOPUS_15022026_na_sayt_fin.xlsx
+
 ---
 
 ## 🧪 Методология
